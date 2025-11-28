@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101010"
+    tools:context=".SettingActivity">
+
+    <!-- 🔹 Thanh tiêu đề -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="#00C3A7"
+        android:paddingHorizontal="16dp">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_back_arrow"
+            android:tint="@color/colorBackgroundGray"
+            android:contentDescription="Quay lại"
+            tools:ignore="UseAppTint" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Thiết lập tài khoản"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/colorBackgroundGray" />
+    </LinearLayout>
+
+    <!-- 🔹 Danh sách cài đặt -->
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:overScrollMode="never">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#101010">
+
+            <!-- 🔸 Nhóm: Tài khoản của tôi -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="10dp"
+                android:text="Tài khoản của tôi"
+                android:textColor="#9E9E9E"
+                android:textSize="14sp" />
+
+            <include
+                layout="@layout/item_account_setting"
+                android:id="@+id/itemAccount"
+                android:tag="Tài khoản và bảo mật" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#222" />
+
+            <include
+                layout="@layout/item_account_setting"
+                android:id="@+id/itemAddress"
+                android:tag="Địa chỉ" />
+
+            <!-- 🔸 Nhóm: Cài đặt -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="10dp"
+                android:text="Cài đặt"
+                android:textColor="#9E9E9E"
+                android:textSize="14sp"
+                android:layout_marginTop="8dp" />
+
+            <include
+                layout="@layout/item_account_setting"
+                android:id="@+id/itemPrivacy"
+                android:tag="Cài đặt riêng tư" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#222" />
+
+            <include
+                layout="@layout/item_account_setting"
+                android:id="@+id/itemLanguage"
+                android:tag="Ngôn ngữ / Language" />
+
+            <!-- 🔸 Nhóm: Hỗ trợ -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="10dp"
+                android:text="Hỗ trợ"
+                android:textColor="#9E9E9E"
+                android:textSize="14sp"
+                android:layout_marginTop="8dp" />
+
+            <include
+                layout="@layout/item_account_setting"
+                android:id="@+id/itemAbout"
+                android:tag="Giới thiệu" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#222" />
+
+            <include
+                layout="@layout/item_account_setting"
+                android:id="@+id/itemDelete"
+                android:tag="Yêu cầu hủy tài khoản" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- 🔹 Nút đăng xuất -->
+    <Button
+        android:id="@+id/btnLogout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:text="Chuyển tài khoản / Đăng xuất"
+        android:backgroundTint="#00C3A7"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="false"
+        android:textSize="16sp"
+        android:padding="12dp" />
+
+</LinearLayout>

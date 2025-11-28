@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SellBooks</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="choose_language">Choose Language</string>
+</resources>

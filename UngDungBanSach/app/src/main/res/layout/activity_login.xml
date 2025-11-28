@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#101010"
+    tools:context=".LoginActivity">
+
+    <!-- Logo -->
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:src="@drawable/ic_logo_book"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_marginBottom="24dp"
+        android:contentDescription="Logo ứng dụng" />
+
+    <!-- Ô nhập tên đăng nhập -->
+    <EditText
+        android:id="@+id/edtUsername"
+        android:hint="Tên đăng nhập"
+        android:inputType="textPersonName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp"
+        android:background="@android:drawable/edit_text"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Ô nhập mật khẩu + con mắt -->
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp">
+
+        <EditText
+            android:id="@+id/edtPassword"
+            android:hint="Mật khẩu"
+            android:inputType="textPassword"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="12dp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginRight="40dp"
+            android:layout_marginEnd="40dp"/>
+
+        <ImageView
+            android:id="@+id/ivTogglePassword"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_alignParentRight="true"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:src="@drawable/ic_eye_off"
+            android:padding="4dp"
+            android:contentDescription="Ẩn/Hiện mật khẩu"/>
+    </RelativeLayout>
+
+    <!-- Checkbox lưu tài khoản -->
+    <CheckBox
+        android:id="@+id/cbRemember"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFFFF"
+        android:text="Lưu tài khoản này"
+        android:layout_marginBottom="12dp"
+        android:buttonTint="#FFFFFF"
+        android:gravity="start"/> <!-- 👈 đảm bảo text nằm bên trái -->
+
+    <!-- Nút đăng nhập -->
+    <Button
+        android:id="@+id/btnLogin"
+        android:text="Đăng nhập"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#00C3A7"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Nút đăng ký -->
+    <Button
+        android:id="@+id/btnGoRegister"
+        android:text="Đăng ký"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#00C3A7"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Đăng nhập bằng mạng xã hội -->
+    <TextView
+        android:text="Hoặc đăng nhập bằng"
+        android:gravity="center"
+        android:textColor="@color/white"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:textStyle="bold"/>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <!-- Nút Google -->
+        <ImageButton
+            android:id="@+id/btnLoginGoogle"
+            android:src="@drawable/ic_google"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:scaleType="fitCenter"
+            android:background="@android:color/transparent"
+            android:contentDescription="Đăng nhập Google"
+            android:layout_marginEnd="16dp"/>
+
+        <!-- Nút Facebook -->
+        <ImageButton
+            android:id="@+id/btnLoginFacebook"
+            android:src="@drawable/ic_facebook"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:scaleType="fitCenter"
+            android:background="@android:color/transparent"
+            android:contentDescription="Đăng nhập Facebook"/>
+    </LinearLayout>
+
+    <!-- Link quên mật khẩu -->
+    <TextView
+        android:id="@+id/tvForgotPassword"
+        android:text="Quên mật khẩu?"
+        android:textColor="#2196F3"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="8dp" />
+
+    <!-- Link chưa có tài khoản -->
+    <TextView
+        android:id="@+id/tvNoAccount"
+        android:text="Chưa có tài khoản? Đăng ký ngay"
+        android:textColor="#4CAF50"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>

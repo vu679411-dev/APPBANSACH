@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SellBooks</string>
+    <string name="login">ログイン</string>
+    <string name="register">登録</string>
+    <string name="choose_language">言語を選択</string>
+</resources>

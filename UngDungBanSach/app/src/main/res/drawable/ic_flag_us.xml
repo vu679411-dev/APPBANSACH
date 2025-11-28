@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Nền trắng -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M0,0h48v48h-48z"/>
+
+    <!-- Sọc đỏ -->
+    <path android:fillColor="#B22234" android:pathData="M0,0h48v4H0z"/>
+    <path android:fillColor="#B22234" android:pathData="M0,8h48v4H0z"/>
+    <path android:fillColor="#B22234" android:pathData="M0,16h48v4H0z"/>
+    <path android:fillColor="#B22234" android:pathData="M0,24h48v4H0z"/>
+    <path android:fillColor="#B22234" android:pathData="M0,32h48v4H0z"/>
+    <path android:fillColor="#B22234" android:pathData="M0,40h48v4H0z"/>
+
+    <!-- Khung xanh (Union) -->
+    <path
+        android:fillColor="#3C3B6E"
+        android:pathData="M0,0h20v20h-20z"/>
+</vector>

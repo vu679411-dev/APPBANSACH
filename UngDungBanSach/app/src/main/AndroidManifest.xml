@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.bansachtructuyen">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_logo_book"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_logo_book"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+        <activity
+            android:name=".WelcomeActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".MainActivity" android:exported="false" />
+
+        <activity android:name=".LoginActivity" />
+        <activity android:name=".RegisterActivity" />
+        <activity android:name=".ChangePasswordActivity" />
+        <activity android:name=".ForgotPasswordActivity" />
+
+
+        <activity android:name=".BookDetailActivity" />
+        <activity android:name=".CartActivity" />
+        <activity android:name=".NotifyActivity" />
+        <activity android:name=".ProfileActivity" />
+
+        <activity android:name=".SettingActivity" />
+        <activity android:name=".AccountSecurityActivity" />
+        <activity android:name=".SelectAddressActivity"
+            tools:ignore="MissingClass" />
+        <activity android:name=".MyProfileActivity" />
+        <activity android:name=".PrivacyActivity" /> <activity android:name=".AddressActivity" />
+        <activity android:name=".AddAddressActivity" />
+
+        <activity android:name=".AccountActivityLogActivity" />
+        <activity android:name=".DeviceManagementActivity" />
+
+        <activity android:name=".AccountActivity" />
+        <activity android:name=".CheckoutActivity" />
+        <activity android:name=".OrderHistoryActivity" />
+        <activity android:name=".VoucherActivity" />
+        <activity android:name=".MembershipActivity" />
+        <activity android:name=".AdminActivity" />
+        <activity android:name=".AdminBookActivity" />
+        <activity android:name=".AdminOrderActivity" />
+        <activity android:name=".OtpVerifyActivity" />
+        <activity android:name=".ResetPasswordActivity" />
+        <activity android:name=".StatisticActivity" />
+        <activity android:name=".AdminReviewActivity" />
+        <activity android:name=".AdminVoucherActivity" />
+
+    </application>
+
+</manifest>

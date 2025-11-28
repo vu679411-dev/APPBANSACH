@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 🌙 Chủ đề chính của ứng dụng -->
+    <style name="Theme.BanSachTrucTuyen" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Màu thương hiệu -->
+        <item name="colorPrimary">#00C3A7</item>
+        <item name="colorPrimaryDark">#009C85</item>
+        <item name="colorAccent">#00C3A7</item>
+
+        <!-- Nền tối và chữ sáng -->
+        <item name="android:windowBackground">#101010</item>
+        <item name="android:textColor">#FFFFFF</item>
+        <item name="android:navigationBarColor">#101010</item>
+        <item name="android:statusBarColor">#101010</item>
+    </style>
+
+    <!-- 🏷️ Kiểu chữ cho TabLayout -->
+    <style name="TabTextStyle" parent="TextAppearance.Design.Tab">
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+
+</resources>

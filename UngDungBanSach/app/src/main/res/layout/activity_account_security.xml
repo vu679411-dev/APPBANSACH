@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/scrollViewAccountSecurity"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101010"
+    android:padding="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:background="#00C3A7"
+            android:paddingHorizontal="12dp">
+
+            <!-- Nút quay lại -->
+            <ImageView
+                android:id="@+id/ivBack"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:contentDescription="Quay lại"
+                android:src="@drawable/ic_back_arrow"
+                android:tint="#FFFFFFFF"
+                tools:ignore="UseAppTint" />
+
+            <!-- Tiêu đề -->
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tài khoản và Bảo mật"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="#FFFFFF"
+                android:gravity="center"
+                android:paddingStart="16dp" />
+        </LinearLayout>
+
+        <!-- Nhóm: Tài Khoản -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tài Khoản"
+            android:textStyle="bold"
+            android:paddingHorizontal="16dp"
+            android:paddingTop="8dp"
+            android:textColor="#FFFFFFFF" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#00C3A7">
+
+            <include layout="@layout/item_setting_row" android:id="@+id/itemProfile" android:tag="Hồ sơ của tôi"/>
+            <include layout="@layout/item_setting_row" android:id="@+id/itemUsername" android:tag="Tên người dùng: hoatruong1301"/>
+            <include layout="@layout/item_setting_row" android:id="@+id/itemPhone" android:tag="Điện thoại: *****09"/>
+            <include layout="@layout/item_setting_row" android:id="@+id/itemEmail" android:tag="Email nhận hóa đơn: t*********3@gmail.com"/>
+            <include layout="@layout/item_setting_row" android:id="@+id/itemSocial" android:tag="Tài khoản mạng xã hội"/>
+            <include layout="@layout/item_setting_row" android:id="@+id/itemChangePass" android:tag="Đổi mật khẩu"/>
+
+            <!-- Đăng nhập nhanh -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                android:gravity="center_vertical">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:layout_height="wrap_content"
+                    android:text="Đăng nhập nhanh"
+                    android:textSize="16sp" />
+
+                <androidx.appcompat.widget.SwitchCompat
+                    android:id="@+id/switchQuickLogin"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cho phép đăng nhập nhanh trên thiết bị này: CH Play"
+                android:textSize="12sp"
+                android:textColor="#888"
+                android:paddingHorizontal="16dp"
+                android:paddingBottom="12dp" />
+        </LinearLayout>
+
+        <!-- Nhóm: Bảo mật -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bảo Mật"
+            android:textStyle="bold"
+            android:paddingHorizontal="16dp"
+            android:paddingTop="16dp"
+            android:textColor="#FFFFFFFF" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#00C3A7">
+
+            <include layout="@layout/item_setting_row" android:id="@+id/itemActivity" android:tag="Kiểm tra hoạt động của tài khoản"/>
+            <include layout="@layout/item_setting_row" android:id="@+id/itemDevices" android:tag="Quản lý thiết bị đăng nhập"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "463333797657",
+    "project_id": "ungdungbansach-1e806",
+    "storage_bucket": "ungdungbansach-1e806.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463333797657:android:da56e9f5218de9a6331f88",
+        "android_client_info": {
+          "package_name": "com.example.bansachtructuyen"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAJdCwsH6lYiA86n0y7oUxB3sjcgTc4Ad4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

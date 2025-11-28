@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_home"
+            android:title="TRANG CHỦ" />
+    </group>
+
+    <item android:title="DANH MỤC SÁCH">
+        <menu>
+            <item android:id="@+id/nav_mamnon" android:title="SÁCH MẦM NON" />
+            <item android:id="@+id/nav_thieunhi" android:title="SÁCH THIẾU NHI" />
+            <item android:id="@+id/nav_kinang" android:title="SÁCH KĨ NĂNG" />
+            <item android:id="@+id/nav_kinhdoanh" android:title="SÁCH KINH DOANH" />
+            <item android:id="@+id/nav_mevabe" android:title="SÁCH MẸ VÀ BÉ" />
+            <item android:id="@+id/nav_vanhoc" android:title="SÁCH VĂN HỌC" />
+            <item android:id="@+id/nav_thamkhao" android:title="SÁCH THAM KHẢO" />
+            <item android:id="@+id/nav_notebook" android:title="NOTEBOOK" />
+            <item android:id="@+id/nav_bestseller" android:title="TOP BEST SELLER" />
+            <item android:id="@+id/nav_blog" android:title="TIN TỨC / BLOG" />
+            <item android:id="@+id/nav_new" android:title="SÁCH MỚI" />
+            <item android:id="@+id/nav_upcoming" android:title="SÁCH SẮP PHÁT HÀNH" />
+        </menu>
+    </item>
+
+    <item android:title="HỆ THỐNG">
+        <menu>
+            <item android:id="@+id/nav_logout" android:title="Đăng xuất" android:icon="@drawable/ic_user"/>
+        </menu>
+    </item>
+
+</menu>

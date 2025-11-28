@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="56dp"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingStart="20dp"
+    android:paddingEnd="20dp"
+    android:background="?attr/selectableItemBackground"
+    android:clickable="true"
+    android:focusable="true">
+
+    <!-- 🔹 Icon bên trái -->
+    <ImageView
+        android:id="@+id/imgIcon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:tint="#00C3A7"
+        android:contentDescription="@string/icon_description"
+        android:layout_marginEnd="16dp"
+        android:visibility="visible"
+        tools:ignore="UseAppTint" />
+
+    <!-- 🔹 Tên mục cài đặt -->
+    <TextView
+        android:id="@+id/tvSettingName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Tên mục"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:maxLines="1"
+        android:ellipsize="end" />
+
+    <!-- 🔹 Mũi tên điều hướng -->
+    <ImageView
+        android:id="@+id/imgArrow"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:src="@drawable/ic_arrow_right"
+        android:tint="#BDBDBD"
+        android:contentDescription="@string/next_icon"
+        tools:ignore="UseAppTint" />
+</LinearLayout>

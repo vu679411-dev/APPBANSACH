@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">SellBooks</string>
+        <string name="login">Đăng nhập</string>
+        <string name="register">Đăng ký</string>
+        <string name="choose_language">Chọn ngôn ngữ</string>
+        <string name="icon_description" tools:ignore="MissingTranslation">Icon mô tả</string>
+        <string name="arrow_icon" tools:ignore="MissingTranslation">Biểu tượng mũi tên điều hướng</string>
+    <string name="next_icon" />
+
+</resources>

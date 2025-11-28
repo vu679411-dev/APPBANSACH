@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/lang_vi"
+        android:title="Tiếng Việt"
+        android:icon="@drawable/ic_flag_vn"/>
+    <item
+        android:id="@+id/lang_en"
+        android:title="English"
+        android:icon="@drawable/ic_flag_us"/>
+    <item
+        android:id="@+id/lang_jp"
+        android:title="日本語"
+        android:icon="@drawable/ic_flag_jp"/>
+</menu>

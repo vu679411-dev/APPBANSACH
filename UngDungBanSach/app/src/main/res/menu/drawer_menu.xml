@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@android:drawable/ic_menu_view"
+            android:title="Trang chủ" />
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@android:drawable/ic_menu_my_calendar"
+            android:title="Tài khoản của tôi" />
+    </group>
+
+    <item android:title="Danh mục sách">
+        <menu>
+            <item
+                android:id="@+id/nav_vanhoc"
+                android:icon="@android:drawable/ic_menu_sort_by_size"
+                android:title="Văn học" />
+            <item
+                android:id="@+id/nav_kinhdoanh"
+                android:icon="@android:drawable/ic_menu_sort_by_size"
+                android:title="Kinh doanh" />
+            <item
+                android:id="@+id/nav_thieunhi"
+                android:icon="@android:drawable/ic_menu_sort_by_size"
+                android:title="Thiếu nhi" />
+            <item
+                android:id="@+id/nav_kinang"
+                android:icon="@android:drawable/ic_menu_sort_by_size"
+                android:title="Kỹ năng sống" />
+            <item
+                android:id="@+id/nav_mamnon"
+                android:icon="@android:drawable/ic_menu_sort_by_size"
+                android:title="Mầm non" />
+            <item
+                android:id="@+id/nav_mevabe"
+                android:icon="@android:drawable/ic_menu_sort_by_size"
+                android:title="Mẹ và bé" />
+            <item
+                android:id="@+id/nav_thamkhao"
+                android:icon="@android:drawable/ic_menu_sort_by_size"
+                android:title="Sách tham khảo" />
+        </menu>
+    </item>
+
+    <item android:title="Hệ thống">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@android:drawable/ic_lock_power_off"
+                android:title="Đăng xuất" />
+        </menu>
+    </item>
+
+</menu>
